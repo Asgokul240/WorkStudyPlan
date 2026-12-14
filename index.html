@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>30-Day .NET POS Project Study Plan</title>
+<style>
+:root{--bg:#f4f7fb;--panel:#fff;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--brand:#2563eb;--brand2:#0f766e;--soft:#eff6ff;--green:#15803d;--shadow:0 8px 28px rgba(15,23,42,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(125deg,#101827,#173b69 68%,#0f766e);color:#fff;padding:42px 20px 34px}
+.wrap{max-width:1120px;margin:auto;padding:0 18px}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:12px;font-weight:800;color:#bfdbfe}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}.lead{max-width:760px;color:#dbeafe;font-size:17px}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{border:1px solid #ffffff42;background:#ffffff12;padding:7px 12px;border-radius:999px;font-size:13px}
+main{padding:28px 0 60px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}.span8{grid-column:span 8}.span4{grid-column:span 4}.span12{grid-column:span 12}
+h2{font-size:22px;margin:0 0 12px}h3{font-size:17px;margin:0 0 8px}.muted{color:var(--muted)}.small{font-size:13px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat{background:#f8fafc;border:1px solid var(--line);padding:12px;border-radius:12px}.stat b{display:block;font-size:21px}.stat span{font-size:12px;color:var(--muted)}
+.progressbar{height:10px;background:#e2e8f0;border-radius:99px;overflow:hidden}.progressbar>div{height:100%;width:0;background:linear-gradient(90deg,#2563eb,#0f766e);transition:width .2s}
+.phase{border-left:4px solid var(--brand);padding:10px 14px;background:#f8fafc;border-radius:0 10px 10px 0;margin:10px 0}.phase:nth-child(2){border-color:#0f766e}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature{padding:14px;border:1px solid var(--line);border-radius:12px;background:#fff}.feature ul{margin:7px 0 0;padding-left:19px}
+.stack{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:12px;background:#eff6ff;color:#1d4ed8;border-radius:7px;padding:5px 9px;font-weight:650}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:9px;padding:9px 13px;font-weight:650;cursor:pointer}.btn.primary{background:var(--brand);color:white;border-color:var(--brand)}.btn:hover{filter:brightness(.97)}
+.week{margin-top:22px}.weekhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:10px}.day{background:#fff;border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}.daytop{display:flex;gap:12px;align-items:center;padding:14px 16px;cursor:pointer}.daynum{width:42px;height:42px;flex:0 0 42px;border-radius:11px;background:#eff6ff;color:#1d4ed8;display:grid;place-items:center;font-weight:800}.daytitle{flex:1}.daytitle strong{display:block}.daytitle span{font-size:12px;color:var(--muted)}.daytop input{width:19px;height:19px;accent-color:var(--green)}.daybody{padding:0 17px 17px 70px;display:none}.day.open .daybody{display:block}.daybody h4{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#475569;margin:13px 0 5px}.daybody ul,.daybody ol{margin:5px 0;padding-left:20px}.deliver{background:#f0fdf4;border:1px solid #bbf7d0;padding:10px 12px;border-radius:9px;margin-top:12px}.interview{background:#f8fafc;padding:10px 12px;border-radius:9px}
+details summary{cursor:pointer;font-weight:700}.note{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px}.danger{background:#fff7ed;border-color:#fed7aa}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;text-transform:uppercase;color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:24px;font-size:13px}
+@media(max-width:760px){.span8,.span4{grid-column:span 12}.stats{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.daybody{padding-left:17px}.weekhead{align-items:start;flex-direction:column}}
+@media print{header{background:#173b69!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.daybody{display:block!important}.controls{display:none}.card,.day{box-shadow:none;break-inside:avoid}body{background:#fff}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Personal career upgrade · Month 01</div>
+<h1>Advanced C# &amp; ASP.NET Core<br>POS Project Study Plan</h1>
+<p class="lead">Learn advanced backend engineering by building a practical POS + e-commerce platform with an Admin Portal and Customer Website.</p>
+<div class="pills"><span class="pill">Start: Monday, 14 Dec 2026</span><span class="pill">Finish: Tuesday, 12 Jan 2027</span><span class="pill">2 hours per day</span><span class="pill">60 learning hours</span></div>
+</div></header>
+<main class="wrap">
+<div class="grid">
+<section class="card span8">
+<h2>Month 1 mission</h2>
+<p>By the end of this month, you should have a well-structured ASP.NET Core backend foundation for a POS and online shopping product. This month prioritizes C#, API design, security, SQL, testing and core commerce workflows. Advanced cloud deployment, payment gateway integration, mobile apps and distributed services will follow in later months.</p>
+<div class="stats">
+<div class="stat"><b>30</b><span>study days</span></div><div class="stat"><b>60</b><span>study hours</span></div><div class="stat"><b>2</b><span>client experiences</span></div><div class="stat"><b>1</b><span>portfolio project</span></div>
+</div>
+<h3 style="margin-top:18px">Your progress</h3>
+<div class="progressbar"><div id="progress"></div></div>
+<p class="small muted" id="progressText">0 of 30 days completed · Progress is saved in this browser.</p>
+<div class="controls"><button class="btn primary" onclick="expandAll()">Expand all days</button><button class="btn" onclick="collapseAll()">Collapse all</button><button class="btn" onclick="window.print()">Print / Save PDF</button><button class="btn" onclick="resetProgress()">Reset progress</button></div>
+</section>
+<aside class="card span4">
+<h2>Daily 2-hour routine</h2>
+<table><tr><td><b>35 min</b><br><span class="muted small">Concept learning</span></td></tr><tr><td><b>60 min</b><br><span class="muted small">Hands-on coding</span></td></tr><tr><td><b>15 min</b><br><span class="muted small">Interview questions</span></td></tr><tr><td><b>10 min</b><br><span class="muted small">Revision and notes</span></td></tr></table>
+<p class="small muted">Suggested: study at a consistent time. If a topic takes longer, understand it properly rather than rushing to tick a box.</p>
+</aside>
+
+<section class="card span12">
+<h2>Project: POS + E-commerce Management Platform</h2>
+<p class="muted">A single commerce platform with separate Admin and Customer experiences, sharing a secure ASP.NET Core API.</p>
+<div class="cols">
+<div class="feature"><h3>Admin Portal</h3><ul><li>Dashboard: sales, orders and key metrics</li><li>Product, category and image management</li><li>Inventory, stock movements and low-stock alerts</li><li>Order management and fulfilment</li><li>Coupons, referral rules and customer management</li><li>GST configuration, tax summaries and reports</li><li>Profit reports based on recorded costs and expenses</li><li>Roles, permissions and audit history</li></ul></div>
+<div class="feature"><h3>Customer Website</h3><ul><li>Registration, login and profile</li><li>Product catalogue, search and product details</li><li>Cart, address and checkout</li><li>Coupon application and referral rewards</li><li>Order history and order tracking</li><li>Saved payment methods through a payment provider</li><li>Notifications and support</li></ul></div>
+</div>
+<h3 style="margin-top:18px">Technology direction</h3>
+<div class="stack"><span class="tag">C# / .NET 10</span><span class="tag">ASP.NET Core Web API</span><span class="tag">SQL Server</span><span class="tag">EF Core</span><span class="tag">Dapper</span><span class="tag">Blazor initially</span><span class="tag">React / TypeScript later</span><span class="tag">xUnit</span><span class="tag">Moq</span><span class="tag">Docker / Azure later</span></div>
+<div class="note" style="margin-top:15px"><b>Important scope decision:</b> In Month 1, build the backend foundation and core product, inventory, cart and order flows. Treat actual payment processing, GST compliance, referral settlement, profit accounting, production hosting and Play Store app as later phases. Use a payment gateway's tokenized/hosted checkout; never store raw card numbers or CVV. GST calculations and invoices must be validated against current rules with a qualified tax professional before production use.</div>
+</section>
+</div>
+
+<div id="curriculum"></div>
+
+<section class="card" style="margin-top:22px">
+<h2>Month-end acceptance checklist</h2>
+<ul>
+<li>Solution builds cleanly and has documented setup instructions.</li>
+<li>Admin and customer APIs use separate authorization policies.</li>
+<li>Products, categories and stock can be managed.</li>
+<li>Customer can browse products, manage a cart and place a test order.</li>
+<li>Order placement validates stock and uses a database transaction.</li>
+<li>Duplicate order submissions are handled safely with an idempotency strategy.</li>
+<li>Validation, centralized errors and structured logging are implemented.</li>
+<li>Unit tests cover important business rules; integration tests cover key API flows.</li>
+<li>README includes architecture, API examples, database setup and known limitations.</li>
+</ul>
+</section>
+<section class="card" style="margin-top:18px">
+<h2>Deployment and progress across devices</h2>
+<p>This file is a static HTML study planner. You can upload it to your domain or host it as a static page. The checkboxes save progress in the browser's local storage, so progress is available again in the same browser on the same device. It does <b>not</b> automatically synchronize between your laptop and phone.</p>
+<p>For cross-device progress, add a small authenticated backend and database later, or use a secure cloud-backed progress service. Do not put database passwords, API keys, payment secrets or other credentials in this HTML file.</p>
+</section>
+</main>
+<footer>Built for your 30-day .NET learning journey · Keep coding, commit your progress, and revise every week.</footer>
+<script>
+const weeks = [
+{title:"Week 1 · Advanced C# fundamentals",range:"14–20 December",days:[
+["Mon, 14 Dec","C# OOP and type system",["Class vs struct; abstract class vs interface; encapsulation, inheritance and polymorphism; virtual/override/new; access modifiers; records overview."],["Create Product, Category and InventoryItem models. Implement IProductRepository. Demonstrate equality and class/struct behavior."],["Abstract class vs interface?","What is polymorphism?","Class vs struct?","What are records useful for?"],"Create a small domain model for products and categories."],
+["Tue, 15 Dec","Collections, generics and equality",["List, Dictionary, HashSet, Queue and Stack; IEnumerable/ICollection/IList; generic types and constraints; equality and GetHashCode."],["Find duplicate SKUs using HashSet. Group products by category. Create a generic Result<T> or paging response type."],["IEnumerable vs IQueryable?","Dictionary lookup complexity?","Why override Equals and GetHashCode together?","When would you use HashSet?"],"Implement in-memory product search and category grouping."],
+["Wed, 16 Dec","Delegates, events and lambdas",["Func, Action, Predicate; events and event handlers; lambdas; closures; event-driven design."],["Create a StockChanged event. Raise it when inventory changes. Add a low-stock notification handler."],["Func vs Action vs Predicate?","What is an event?","What is a closure?","How are events different from delegates?"],"Create a stock notification event flow."],
+["Thu, 17 Dec","Advanced LINQ",["Deferred vs immediate execution; Select/SelectMany; GroupBy; joins; Any/All; First/Single; IQueryable and expression trees."],["Calculate category-wise product counts, low-stock products, best-selling product from sample order lines, and duplicate SKUs."],["What is deferred execution?","Select vs SelectMany?","FirstOrDefault vs SingleOrDefault?","Why can IQueryable be more efficient with EF Core?"],"Complete 12–15 LINQ exercises using commerce data."],
+["Fri, 18 Dec","Exceptions and resource management",["try/catch/finally; custom exceptions; throw vs throw ex; IDisposable; using; IAsyncDisposable; GC fundamentals."],["Create ProductNotFoundException and InsufficientStockException. Implement safe disposal for a sample resource."],["throw vs throw ex?","What is IDisposable?","Why should exceptions not control normal business flow?","What does finally guarantee?"],"Create reusable domain exceptions for product and inventory rules."],
+["Sat, 19 Dec","Modern C# features",["Nullable reference types; init; pattern matching; extension methods; tuples; records; switch expressions; ValueTask overview."],["Create immutable request/response records. Add extension methods for filtering products. Use pattern matching for stock status."],["Record vs class?","What are nullable reference types?","What is an extension method?","When might ValueTask be useful?"],"Refactor product domain models using modern C#."],
+["Sun, 20 Dec","Week 1 revision and assessment",["Revise OOP, collections, generics, delegates, events, LINQ, exceptions and modern C#."],["Build a console-based mini inventory engine: add/update product, search by SKU, category filtering, stock adjustment and low-stock detection."],["Explain your product model. Explain a LINQ query. Explain how your stock event works. Solve 2 short C# problems."],"Commit Week 1 code and write a one-page revision note."]
+]},
+{title:"Week 2 · Async programming and ASP.NET Core internals",range:"21–27 December",days:[
+["Mon, 21 Dec","Async and await",["Task/Task<T>; async/await; I/O-bound vs CPU-bound; Task.WhenAll/WhenAny; exception propagation; ConfigureAwait context."],["Create async product and category repository methods. Fetch dashboard summary data concurrently with Task.WhenAll."],["Does async mean another thread?","Task vs Task<T>?","When should Task.WhenAll be used?","What happens when an awaited task throws?"],"Add asynchronous service methods to the POS solution."],
+["Tue, 22 Dec","Threading and concurrency",["Thread vs Task; ThreadPool; lock; SemaphoreSlim; race conditions; deadlocks; thread safety."],["Simulate two customers attempting to buy the last unit. Demonstrate the race condition and design a safe database-level solution."],["Thread vs Task?","What is a race condition?","lock vs SemaphoreSlim?","Why is an in-memory lock insufficient across multiple app instances?"],"Document how overselling will be prevented."],
+["Wed, 23 Dec","Cancellation and background jobs",["CancellationToken; CancellationTokenSource; token propagation; IHostedService; BackgroundService; graceful shutdown."],["Create a cancellable report export. Create a background worker that processes queued order notifications."],["What is CancellationToken?","IHostedService vs BackgroundService?","How do you propagate cancellation?","How should a worker handle transient failures?"],"Add a background notification worker prototype."],
+["Thu, 24 Dec","Memory and performance fundamentals",["Stack/heap concepts; GC generations; LOH; allocations; StringBuilder; Span<T> and Memory<T> overview; profiling mindset."],["Compare string concatenation with StringBuilder. Process a large product list and identify unnecessary allocations."],["How does GC work?","What is LOH?","String vs StringBuilder?","What problem does Span<T> address?"],"Write a short performance note with measured observations."],
+["Fri, 25 Dec","Dependency injection and configuration",["IoC; transient/scoped/singleton; constructor injection; options pattern; configuration providers; secrets management concepts."],["Register product, inventory and order services. Configure typed options. Demonstrate and fix a scoped service captured by singleton."],["What are DI lifetimes?","What is a captive dependency?","Why is DbContext usually scoped?","How does the Options pattern help?"],"Wire service and repository dependencies in the API."],
+["Sat, 26 Dec","Middleware and request pipeline",["Program.cs; WebApplicationBuilder; middleware order; Use/Run/Map; custom middleware; exception handling; request logging."],["Build request timing middleware and centralized exception middleware. Add correlation ID logging."],["What is middleware?","Use vs Run vs Map?","Why does middleware order matter?","Where should exception handling middleware be placed?"],"Add global error handling and request logging."],
+["Sun, 27 Dec","Week 2 revision",["Revise async, concurrency, cancellation, background workers, memory, DI, configuration and middleware."],["Create an async stock alert workflow with cancellation, DI, logging and safe error handling."],["Explain async request flow. Explain DI scopes. Explain how background workers shut down. Solve 2 coding problems."],"Commit Week 2 and record five concepts you can explain confidently."]
+]},
+{title:"Week 3 · ASP.NET Core API and commerce workflows",range:"28 December – 3 January",days:[
+["Mon, 28 Dec","Web API foundations",["Controllers, Minimal APIs, routing, model binding, DTOs, HTTP verbs, status codes, dependency injection in endpoints."],["Create Product and Category CRUD endpoints. Use DTOs and return appropriate HTTP status codes."],["Controllers vs Minimal APIs?","What is model binding?","Why use DTOs?","When should an API return 201 Created?"],"Create the first working Products API."],
+["Tue, 29 Dec","REST design, pagination and API contracts",["Resource-oriented routes; pagination; filtering; sorting; API versioning concepts; idempotency; OpenAPI/Swagger."],["Build GET /api/products with search, category filter, sort and pagination. Document request and response examples."],["What makes an API RESTful?","What is idempotency?","PUT vs PATCH?","Why must pagination have stable ordering?"],"Publish documented product catalogue endpoints."],
+["Wed, 30 Dec","Authentication and authorization",["Authentication vs authorization; JWT; claims; roles; policy authorization; ASP.NET Core Identity overview; OAuth2/OIDC concepts."],["Create admin and customer roles. Protect product management endpoints for admins and customer profile endpoints for authenticated users."],["How does JWT validation work?","Claims vs roles?","Role vs policy authorization?","Where should signing keys be stored?"],"Implement separate Admin and Customer authorization policies."],
+["Thu, 31 Dec","Validation and consistent errors",["Data annotations; custom validation; FluentValidation overview; ProblemDetails; filters; centralized exception handling."],["Validate product name, SKU, price and stock. Return structured validation errors and domain conflict responses."],["Where should business validation live?","What is ProblemDetails?","Middleware vs action filter?","How should validation errors be represented?"],"Add consistent validation and error responses."],
+["Fri, 1 Jan","EF Core and relational modeling",["DbContext lifecycle; migrations; tracking/AsNoTracking; relationships; projection; transactions; concurrency tokens; query behavior."],["Create Product, Category, Inventory, StockMovement, Customer, Cart, Order and OrderItem entities. Configure relationships and migrations."],["Tracking vs AsNoTracking?","Eager vs lazy loading?","What is optimistic concurrency?","Why use a transaction for order placement?"],"Create the initial SQL Server schema using EF Core."],
+["Sat, 2 Jan","Inventory and order placement",["Business invariants; transaction boundaries; stock reservation concepts; concurrency; idempotency keys; order state transitions."],["Implement a simplified checkout service: validate cart, check stock, create order and order lines, reduce stock atomically, and reject duplicate submissions."],["How do you prevent overselling?","Why must checkout be transactional?","What is idempotency?","How do you model order status transitions?"],"Complete a safe test checkout flow without real payment."],
+["Sun, 3 Jan","Week 3 revision and API assessment",["Revise REST, auth, validation, EF Core, transactions, concurrency and order flow."],["Demonstrate admin product creation, customer product browsing, cart checkout, stock deduction and order lookup using Swagger/Postman."],["Explain the complete checkout request. Explain authorization boundaries. Explain transaction rollback."],"Commit Week 3 and capture API examples in the README."]
+]},
+{title:"Week 4 · SQL, Dapper, testing and architecture",range:"4–10 January",days:[
+["Mon, 4 Jan","SQL performance and data integrity",["Indexes; execution plans; seek vs scan; joins; CTEs; window functions; constraints; transactions; parameterization."],["Write queries for daily sales, product stock, top-selling products and order totals. Inspect execution plans and add justified indexes."],["Clustered vs nonclustered index?","Seek vs scan?","How do you inspect a slow query?","Why are constraints important?"],"Add a SQL reporting query set and document indexes."],
+["Tue, 5 Jan","Dapper and mixed data access",["Dapper Query/QueryAsync; Execute; DynamicParameters; multi-mapping; stored procedures; transactions; EF Core vs Dapper."],["Use Dapper for a sales summary report and top-selling products query. Keep transactional writes in a clearly defined service."],["Dapper vs EF Core?","QueryAsync vs ExecuteAsync?","How do parameters prevent SQL injection?","When is Dapper a good choice?"],"Add one reporting repository using Dapper."],
+["Wed, 6 Jan","Unit testing business rules",["xUnit; Arrange-Act-Assert; Fact/Theory; Moq; test doubles; deterministic tests; business rule testing."],["Test price validation, coupon eligibility, stock availability, order total calculation and duplicate order protection."],["What should be unit tested?","Mock vs stub?","Why avoid testing private methods directly?","How do you test failure paths?"],"Write at least 10 meaningful unit tests."],
+["Thu, 7 Jan","Integration testing",["WebApplicationFactory; test server; HTTP assertions; test database isolation; integration test boundaries."],["Test product GET/POST, admin authorization, customer access, invalid product input and checkout failure."],["Unit vs integration testing?","What does WebApplicationFactory provide?","Why can EF InMemory differ from SQL Server?","How do you isolate test data?"],"Write at least five integration tests."],
+["Fri, 8 Jan","Clean Architecture and SOLID",["Domain/Application/Infrastructure/API boundaries; dependency inversion; use cases; repository trade-offs; modular monolith."],["Organize product, inventory and order use cases into layers. Keep controllers thin and business rules testable."],["Explain SOLID. What is dependency inversion? Why use a modular monolith first? When is a repository abstraction useful?"],"Refactor the solution into clear, maintainable layers."],
+["Sat, 9 Jan","Coupons, referral rules and order calculations",["Pure domain logic; percentage/fixed discounts; eligibility; expiry; usage limits; referral attribution; rounding and money types."],["Implement a coupon validation service with expiry, minimum cart value and usage limit. Calculate order totals with a clear tax/discount breakdown."],["Where should coupon rules live?","How do you prevent coupon reuse?","Why use decimal for money?","How should discount and tax calculation order be defined?"],"Add test-covered coupon and referral rule prototypes. Treat tax rules as configurable, not hard-coded."],
+["Sun, 10 Jan","Week 4 revision and quality review",["Revise SQL, Dapper, testing, architecture, coupon rules and money calculations."],["Run all tests, inspect logs, review API security, verify transaction boundaries and update the architecture diagram."],["Explain your architecture in five minutes. Explain how checkout handles failures. Explain how you test business rules."],"Tag a stable Month 1 milestone in Git."]
+]},
+{title:"Final two days · Demo and interview assessment",range:"11–12 January",days:[
+["Mon, 11 Jan","End-to-end project integration",["Review product catalogue, admin permissions, customer browsing, cart, checkout, inventory updates, order history and test coverage."],["Run the solution from a clean setup. Demonstrate admin product creation, customer checkout with a test payment status, stock update and order tracking."],["Walk through the checkout sequence. Identify the transaction boundary. Explain the security model. What would you improve next?"],"Prepare a 5–10 minute project demo and update README setup steps."],
+["Tue, 12 Jan","Final assessment and next-month plan",["Review weak topics; inspect test results; list known limitations; plan Azure, Docker, CI/CD, React and system design for Month 2."],["Solve two C# problems, write three SQL queries, debug one API issue and explain one architecture decision without notes."],["10 C# questions, 10 ASP.NET Core questions, 5 SQL questions and a project walkthrough."],"Complete the Month 1 retrospective and create your Month 2 backlog."]
+]}
+];
+
+const root=document.getElementById('curriculum');
+const saved=JSON.parse(localStorage.getItem('posStudyDone')||'{}');
+let dayCount=0;
+weeks.forEach((w,wi)=>{
+ const section=document.createElement('section');section.className='week';
+ const head=document.createElement('div');head.className='weekhead';
+ head.innerHTML=`<div><h2>${w.title}</h2><div class="muted small">${w.range}</div></div><div class="muted small">${w.days.length} study days</div>`;
+ section.appendChild(head);
+ w.days.forEach((d,di)=>{
+  dayCount++;const key=String(dayCount);
+  const article=document.createElement('article');article.className='day';
+  const top=document.createElement('div');top.className='daytop';
+  top.innerHTML=`<div class="daynum">${String(dayCount).padStart(2,'0')}</div><div class="daytitle"><strong>${d[0]} · ${d[1]}</strong><span>2 hours · Learn, code, interview and revise</span></div><input type="checkbox" aria-label="Mark day ${dayCount} complete" ${saved[key]?'checked':''}>`;
+  top.addEventListener('click',e=>{if(e.target.tagName!=='INPUT')article.classList.toggle('open')});
+  const cb=top.querySelector('input');cb.addEventListener('click',e=>e.stopPropagation());cb.addEventListener('change',()=>{saved[key]=cb.checked;localStorage.setItem('posStudyDone',JSON.stringify(saved));updateProgress()});
+  const body=document.createElement('div');body.className='daybody';
+  const list=(items)=>'<ul>'+items.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+  body.innerHTML=`<h4>Learn · 35 minutes</h4>${list(d[2])}<h4>Hands-on coding · 60 minutes</h4>${list(d[3])}<h4>Interview questions · 15 minutes</h4><div class="interview">${list(d[4])}</div><div class="deliver"><b>Daily deliverable</b><br>${d[5]}</div>`;
+  article.append(top,body);section.appendChild(article);
+ });
+ root.appendChild(section);
+});
+function updateProgress(){const done=Object.values(saved).filter(Boolean).length;document.getElementById('progress').style.width=(done/30*100)+'%';document.getElementById('progressText').textContent=`${done} of 30 days completed · Progress is saved in this browser.`}
+function expandAll(){document.querySelectorAll('.day').forEach(x=>x.classList.add('open'))}
+function collapseAll(){document.querySelectorAll('.day').forEach(x=>x.classList.remove('open'))}
+function resetProgress(){if(confirm('Reset all 30-day progress on this browser?')){localStorage.removeItem('posStudyDone');Object.keys(saved).forEach(k=>delete saved[k]);document.querySelectorAll('.daytop input').forEach(x=>x.checked=false);updateProgress()}}
+updateProgress();
+</script>
+</body></html>
